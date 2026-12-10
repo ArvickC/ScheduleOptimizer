@@ -1,4 +1,5 @@
 # Schedule Optimizer
+> Arvick Chandnani, Kosuke Ejiri, Hrishik Madhav
 
 Builds a weekly schedule of barista shifts, with fixed rest and meal breaks, in 30-minute blocks. It uses mixed-integer linear programming (MILP) solved with HiGHS. The schedule:
 
