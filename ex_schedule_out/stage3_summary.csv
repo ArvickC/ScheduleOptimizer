@@ -1,0 +1,4 @@
+stage,objective,headcount_shortage_person_hours,skill_shortage_point_hours,experienced_shortage_person_hours,trainee_without_mentor_person_hours,minimum_hours_shortfall_total,target_hours_deviation_total,total_paid_hours,headcount_short_blocks,short_blocks_at_cap
+stage2,1638.2800000000002,0.0,20.66666666666667,5.333333333333334,0.0,0.0,56.5,421.5,0,0
+stage3,1533.9966666666667,0.0,17.5,4.833333333333333,0.0,0.0,53.5,424.5,0,0
+change,-104.28333333333353,0.0,-3.1666666666666714,-0.5000000000000009,0.0,0.0,-3.0,3.0,0,0

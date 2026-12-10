@@ -1,0 +1,2 @@
+variable,type,unit,positive_entries,total_amount,total_amount_hours,largest_amount,total_penalty
+dev,target_hours_deviation,hours,22,57.50000000001701,0,3.5,28.750000000008505

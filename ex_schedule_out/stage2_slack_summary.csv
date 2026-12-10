@@ -1,0 +1,6 @@
+variable,type,unit,positive_entries,total_amount,total_amount_hours,largest_amount,total_penalty
+dev,target_hours_deviation,hours,22,56.5,0.0,3.5,28.25
+sE,experienced_shortage,people,6,6.0,2.0,1.0,400.0
+sEr,experienced_shortage_rest_window,people,20,20.0,3.333333333333333,1.0,666.6666666666665
+sS,skill_shortage,skill_points,10,14.0,4.666666666666666,3.0,9.333333333333334
+sSr,skill_shortage_rest_window,skill_points,55,96.0,16.0,4.0,32.0
